@@ -44,3 +44,7 @@ The private archive retains working material, research history, versioned outcom
 - **Proven:** Established by a mathematical proof that withstands review; empirical tests alone do not qualify.
 
 At present, the findings listed in this public repository should **not** be treated as independently replicated or new mathematical proofs.
+
+## Interpretation of the new public results
+
+External-source observations and independent replication are distinct evidence categories. Public datasets can support an external-data evaluation without their authors endorsing or reproducing our results. A model that fits a full reference dataset may nevertheless be rejected on held-out observations; both outcomes should be reported. Comparisons with different statistical objectives are reported separately from equivalent-task speed comparisons. Locally repeated scientific outputs do not remove the need for independent replication, and a failed acceptance condition remains open until prospectively validated.

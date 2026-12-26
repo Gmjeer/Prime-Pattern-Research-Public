@@ -43,6 +43,81 @@ Earlier experiments tested modular restrictions, grouping, and wave-related desc
 
 An exploratory synthetic experiment recovered a **previously known** governing mathematical constraint from constructed data. It showed that a constrained search can recover an imposed relationship; it did not demonstrate a new law of physics or a unification of micro- and macroscopic phenomena.
 
+
+## Physics 26E1: numerical stability
+
+| Measurement | Result |
+| --- | ---: |
+| Synthetic systems | 64 |
+| Matching decisions | 64/64 |
+| In-grammar true relationships retained | 55/56 |
+| Incorrect unique conclusions | 0 |
+| Numerical solver failures in tested approach | 0 |
+| Evaluation speedup vs individual reference, first run / replay | 7.26× / 6.79× |
+
+Both research-environment executions yielded matching scientific outputs. One true relationship was not retained. Timing excludes data generation and input/output. This was a bounded synthetic pilot, not a claim about all numerical solvers.
+
+## Physics 26E2: noise, outliers and missing observations
+
+72 synthetic systems, 56 with a specified true candidate relationship.
+
+| Measurement | Ordinary least-squares comparison | Alternative statistical evaluation |
+| --- | ---: | ---: |
+| True relationships retained | 41/56 | 55/56 |
+| Incorrect unique conclusions | 0 | 0 |
+| Unique conclusions supported by holdout | 38 | 46 |
+| Outlier-only cases retaining truth | 1/8 | 8/8 |
+| Combined outliers and missing observations retaining truth | 1/8 | 7/8 |
+| Candidate retained in 16 changing-relationship or outside-model cases | 0/16 | 0/16 |
+
+The alternative evaluation was substantially slower, and the statistical criteria differ; the results are not an equivalent-objective speed comparison. One true relationship remained unrecovered. Scientific outputs matched across two executions in the research environment.
+
+## Physics 26E3: matched-task numerical comparison
+
+Six tested numerical approaches agreed on all 142 system-level decisions; each retained 102/118 in-grammar truths, recorded zero incorrect unique conclusions and had zero solver failures. This was a re-analysis of preserved observations, not a newly held-out test.
+
+For two systems with 4,560 candidate equations each:
+
+| Measurement | First execution | Replay |
+| --- | ---: | ---: |
+| Fastest tested approach | 4.10 ms | 5.33 ms |
+| Next-fastest tested approach | 14.06 ms | 13.33 ms |
+| Individual least-squares reference | 125.62 ms | 116.12 ms |
+| Speedup vs next-fastest tested approach | 3.43× | 2.50× |
+
+The reported elapsed time covers candidate fitting, validation and decisions on prepared observations; it excludes loading data and generating candidates. Sixteen specified true relationships were not retained. Larger-size cases were few. This is not an end-to-end symbolic-discovery result, nor a comparison against every optimized solver. Broader symbolic-regression comparisons and memory benchmarks remain pending.
+
+## Physics 26E4: externally sourced scientific observations
+
+| Source | Observations tested | Result |
+| --- | ---: | --- |
+| Selected AI Feynman published synthetic examples | 3 × 256 | 3/3 published relationships retained and supported on holdout |
+| NIST Pontius load-cell calibration | 40 measured observations | Published reference model retained |
+| NIST Norris ozone-monitor calibration | 36 measured observations | Published reference model not retained; both tested approaches abstained |
+
+Both measured datasets' published reference-model coefficients were reproduced within the predetermined numerical tolerance in a separate full-data fit. In the Norris evaluation, validation mean squared error was 1.28175 against the predetermined acceptance threshold of 1.08414; the held-out mean squared error was 0.56424. This is a failed reference-retention test, not an incorrect unique conclusion. No retrospective threshold alteration was made to the original experiment.
+
+The external-data acceptance gate **did not pass** (1/2 measured reference models retained). The three equation datasets are small, selected synthetic examples from the public AI Feynman research program, not the entire benchmark, and the known relationships were represented within the test's bounded candidate space. The measured observations are from public NIST reference datasets. These are external sources, not independent replication of our research by their authors.
+
+Public source references: [AI Feynman publication](https://doi.org/10.1126/sciadv.aay2631); NIST Statistical Reference Datasets [Pontius](https://itl.nist.gov/div898/strd/lls/data/Pontius.shtml) and [Norris](https://itl.nist.gov/div898/strd/lls/data/Norris.shtml).
+
+## Physics 26E4R: prospective uncertainty-calibration pilot
+
+600 new synthetic systems were evaluated. Selected aggregate outcomes:
+
+| Measurement | Earlier comparison | Alternative evaluation |
+| --- | ---: | ---: |
+| True relationships retained, 300 matched-noise systems | 277/300 | 291/300 |
+| Incorrect unique conclusions, matched-noise systems | 6 | 0 |
+| Strong outside-model/changing-relationship cases retaining any viable candidate | 98/200 | 0/200 |
+| True relationships retained, 100 calibration-mismatch systems | 0/100 | 0/100 |
+
+The alternative passed the prespecified matched-noise synthetic acceptance criteria, but the calibration-mismatch condition produced abstention rather than true-relationship retention. The original external-data failure has not been cleared. Further externally measured validation is necessary. The result is conditional on the test assumptions; it does not establish general robustness or universal statistical guarantees.
+
+## Verification status for the December 2026 additions
+
+The new experimental results were each executed twice in the research environment, and their preserved scientific outputs and data integrity were verified. These are local reproductions, not independent replication by outside researchers. Independent reproduction on a separate owner computer is still pending for these additions. Source code, internal datasets and implementation details remain private.
+
 ## Research policy
 
 We report observed successes alongside limitations, missed cases, alternate explanations, numerical sensitivity, and failed generalization. Additional implementation details and source datasets are withheld pending disclosure review; this limits public reproducibility.

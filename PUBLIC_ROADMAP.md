@@ -4,10 +4,10 @@ This page describes **research areas**, not the confidential implementation road
 
 ## Current work
 
-- Review numerical stability and the cases where candidate relationships were not retained.
-- Compare computational performance under more demanding baseline and resource measurements.
-- Test whether conclusions remain stable across different data conditions and independent evaluation environments.
-- Continue documenting adverse findings and the limitations of synthetic studies.
+- Numerical stability, imperfect-observation and matched-task numerical comparisons have yielded documented preliminary results; broader competitive and resource comparisons remain open.
+- Selected external equation examples and two measured calibration datasets have been evaluated. The measured-data acceptance gate did not pass.
+- Further investigate reliability under differing observation and calibration conditions; obtain further independent measured data.
+- Continue documenting adverse findings, including missed true relationships and failed validation conditions, before broader scaling and generalization claims.
 
 ## Ongoing research areas
 

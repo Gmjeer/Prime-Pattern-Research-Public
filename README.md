@@ -27,8 +27,13 @@ Research questions are not presented as proven discoveries.
 | **Physics 26E — shared calculations** | A local reproduction of 240 synthetic systems matched the original scientific decision rows exactly. All tested methods agreed on decisions; 188 of 192 in-grammar truths were retained; no incorrect unique conclusion was recorded. | Four true relationships were missed. The result does not establish performance in a production application. |
 | **Physics 26E — local performance** | On the reproduction computer, the shared-calculation approach was up to **7.18× faster than the tested grouped-QR baseline** over six candidate sizes (10–18,336). | Timings are specific to this benchmark and environment. Not a claim of superiority to all optimized numerical solvers. |
 | **Physics 26E — numerical comparison** | Among 720 compared arrays, 479 were exactly equal, 231 passed the stated numerical tolerance, and 10 exceeded it; all scientific decisions remained unchanged. | Numerical discrepancies remain under investigation. |
+| **Physics 26E1 — numerical stability** | 64/64 matching decisions; 55/56 in-grammar relationships retained; zero incorrect unique decisions. | Small synthetic pilot; one relationship missed. |
+| **Physics 26E2 — imperfect observations** | Alternative evaluation retained 55/56 true relationships versus 41/56 for the ordinary least-squares comparison; zero incorrect unique conclusions for either. | 72 synthetic systems; the alternative took more time and used a different statistical criterion. |
+| **Physics 26E3 — numerical comparison** | Six tested approaches agreed on all 142 decisions. At the largest tested workload, the fastest approach was 3.43× and 2.50× faster than the next-fastest tested approach in the two runs. | 102/118 truths retained; reused observations, two systems at the largest size, not full symbolic search. |
+| **Physics 26E4 — external observations** | Three selected externally generated benchmark relationships were retained; one of two measured calibration reference models was retained. | Both published reference-model coefficient fits matched certified values; the external-data acceptance gate failed. |
+| **Physics 26E4R — uncertainty calibration** | 291/300 matched-noise truths retained; zero wrong unique conclusions; no candidate retained in 200 strong outside-model or changing-relationship cases. | On 100 cases with a calibration mismatch, zero true relationships were retained. Synthetic pilot only; external-data gate remains unresolved. |
 
-Numbers above refer to controlled research runs, not independent external replication. See [Findings and limitations](FINDINGS.md).
+Numbers above refer to controlled research runs, including selected externally sourced observations, not independent replication by other researchers. See [Findings and limitations](FINDINGS.md).
 
 ## How tests are conducted
 
@@ -46,7 +51,7 @@ See [Testing standards](TESTING_METHODS.md). Reproducing our published findings 
 
 ## Research updates
 
-The current emphasis is on numerical stability, missed-relationship analysis, memory/performance benchmarking, stronger reference solvers, and independent data. Longer-term areas include prime-number investigations and the search for relationships that connect behavior across different physical scales.
+The current emphasis is on resolving missed relationships when measurement conditions change, stronger reference comparisons, and validation with additional externally measured data. Resource and scaling studies remain pending. Longer-term areas include prime-number investigations and the search for relationships that connect behavior across different physical scales.
 
 See the [public research outlook](PUBLIC_ROADMAP.md).
 
