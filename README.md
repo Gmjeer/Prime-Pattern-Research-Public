@@ -49,6 +49,29 @@ We maintain a private authoritative research archive and a separate public summa
 
 See [Testing standards](TESTING_METHODS.md). Reproducing our published findings independently may require additional disclosures that have not yet been authorized.
 
+## December 26, 2026 — Advancing Mathematical Relationship Research
+
+**Research lead: Shane A. Fortner**
+
+Recent experiments have expanded our evaluation capabilities to workloads exceeding one million mathematical candidate pairs.
+
+### Latest verified results
+
+- More than 2.2 million candidate evaluations across four physical GPU benchmark runs.
+- 100% agreement with reference decisions across those runs.
+- Successful repeat testing and research evidence integrity verification.
+- Comparative CPU and GPU testing demonstrated that performance depends on workload size and computing resources.
+
+These are controlled benchmarks, not independent external replication. Timing scopes differ, and no universal performance advantage is claimed.
+
+### Our broader research goals
+
+Our goal is not simply to find patterns, but to discover the mathematical relationships that generate patterns, the relationships that govern those relationships, and the fundamental principles from which complex systems emerge.
+
+Continuing research includes mathematical relationship discovery, prime-number patterns and distributions, relationships connecting microscopic and macroscopic systems, computational efficiency and scalability, and independent validation and uncertainty evaluation.
+
+These findings represent controlled experimental progress, not proof of a new mathematical theorem or fundamental physical law. Proprietary software, algorithms, internal architecture and unpublished research methods remain private.
+
 ## Research updates
 
 The current emphasis is on resolving missed relationships when measurement conditions change, stronger reference comparisons, and validation with additional externally measured data. Resource and scaling studies remain pending. Longer-term areas include prime-number investigations and the search for relationships that connect behavior across different physical scales.
