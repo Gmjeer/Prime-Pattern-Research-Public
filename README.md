@@ -1,13 +1,19 @@
 # Prime Pattern Research
 
 **Public research journal | Research lead: Shane A. Fortner**  
-**Last public update: December 26, 2026**
+**Last public update: December 27, 2026**
 
 Prime Pattern Research studies how mathematical relationships can be identified, evaluated, compared, and tested across complex systems. This repository publishes selected findings and high-level research methods. It is **not** the source-code repository for the underlying research software.
 
 We investigate mathematical structure in areas including numerical computation, prime numbers, and physical systems. Our aim is to distinguish useful relationships from coincidence, quantify computational gains where they occur, and test whether findings generalize beyond their original examples.
 
 > **Scientific status:** This is an ongoing experimental research program. We have not established a new fundamental law of physics, a theory of everything, or a new theorem about prime numbers.
+
+## Primary research objectives
+
+Our two primary objectives are the search for a unified physical theory and the discovery of underlying prime-number patterns. Computational improvements support these investigations.
+
+Read the [expanded December 27 research findings](RESEARCH_RESULTS_2026_12_27.md), including quantitative results, negative findings and limitations.
 
 ## What we are doing
 
@@ -74,7 +80,7 @@ These findings represent controlled experimental progress, not proof of a new ma
 
 ## Research updates
 
-The current emphasis is on resolving missed relationships when measurement conditions change, stronger reference comparisons, and validation with additional externally measured data. Resource and scaling studies remain pending. Longer-term areas include prime-number investigations and the search for relationships that connect behavior across different physical scales.
+The current emphasis is on resolving missed relationships when measurement conditions change, stronger reference comparisons, and validation with additional externally measured data. Initial resource and scaling studies have been conducted; broader validation remains pending. Longer-term areas include prime-number investigations and the search for relationships that connect behavior across different physical scales.
 
 See the [public research outlook](PUBLIC_ROADMAP.md).
 
