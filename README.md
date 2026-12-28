@@ -3,7 +3,7 @@
 **Public research journal | Research lead: Shane A. Fortner**  
 **Last public update: December 27, 2026**
 
-Prime Pattern Research studies how mathematical relationships can be identified, evaluated, compared, and tested across complex systems. This repository publishes selected findings and high-level research methods. It is **not** the source-code repository for the underlying research software.
+Prime Pattern Research studies how mathematical relationships can be identified, evaluated, compared, and tested across complex systems. This repository publishes selected findings and general research standards. It is **not** the source-code repository for the underlying research software.
 
 We investigate mathematical structure in areas including numerical computation, prime numbers, and physical systems. Our aim is to distinguish useful relationships from coincidence, quantify computational gains where they occur, and test whether findings generalize beyond their original examples.
 
@@ -77,6 +77,20 @@ Our goal is not simply to find patterns, but to discover the mathematical relati
 Continuing research includes mathematical relationship discovery, prime-number patterns and distributions, relationships connecting microscopic and macroscopic systems, computational efficiency and scalability, and independent validation and uncertainty evaluation.
 
 These findings represent controlled experimental progress, not proof of a new mathematical theorem or fundamental physical law. Proprietary software, algorithms, internal architecture and unpublished research methods remain private.
+
+
+## December 27, 2026 — Relationships, aggregation and measurement uncertainty
+
+**Research lead: Shane A. Fortner**
+
+Recent controlled mathematical experiments produced the following findings:
+
+- Aggregating information can introduce apparent relationships absent from the underlying system. In one synthetic study, 53 of 1,109 tested partitions introduced unsupported comparabilities; 242 produced cyclic aggregate structures. These categories may overlap.
+- In a synthetic density-estimation study, mean relative error was 3.73% across 200 systems under calibrated conditions.
+- Agreement between measurements is not sufficient to establish accuracy. In a separate stress study, 240 of 240 individual calibration disturbances were detected, but all 120 shared-disturbance cases produced apparently consistent estimates whose uncertainty intervals missed the true value.
+- In 64 synthetic overlapping-system cases, mean relative estimation error was 2.05% with overlap accounted for, versus 10.24% when shared observations were double-counted.
+
+These findings concern controlled mathematical models, not newly measured physical phenomena. Physical validation remains unresolved; available published measurements were insufficient to establish the proposed physical quantities. No new fundamental physical law, theory of everything, or prime-number theorem has been established. Research-environment repeat testing is not independent external replication. Proprietary methods, unpublished hypotheses, source code and internal evidence remain private, limiting independent reproduction.
 
 ## Research updates
 
